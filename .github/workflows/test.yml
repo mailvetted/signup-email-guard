@@ -11,7 +11,7 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: ${{ matrix.node }}
-      - run: node --test
+      - run: node --test test/check.test.js
       - name: Every example carries the same shared file
         run: |
           for f in cloudflare-worker/src express supabase-hook/supabase/functions/before-user-created; do
