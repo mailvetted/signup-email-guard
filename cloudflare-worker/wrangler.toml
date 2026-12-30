@@ -1,0 +1,17 @@
+name = "signup-email-guard"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Run the Worker only on your signup endpoint(s); everything else never touches it.
+routes = [
+  { pattern = "example.com/signup", zone_name = "example.com" },
+]
+
+[vars]
+PROTECTED_PATHS = "/signup"
+EMAIL_FIELD = "email"
+TIMEOUT_MS = "5000"
+REJECT_DISPOSABLE = "true"
+REJECT_ROLE = "false"
+REJECT_CATCH_ALL = "false"
+# Secret, not a var:  npx wrangler secret put MAILVETTED_API_KEY

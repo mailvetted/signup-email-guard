@@ -1,0 +1,7 @@
+{
+  "name": "mailvetted-express-example",
+  "private": true,
+  "type": "module",
+  "dependencies": { "express": "^5.1.0" },
+  "scripts": { "start": "node example.js" }
+}
